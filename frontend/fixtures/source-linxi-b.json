@@ -1,0 +1,28 @@
+{
+  "fileId": "SRC-YUNXI-B",
+  "title": "云溪合成学校题库来件 B（教研组）",
+  "school": "云溪合成学校",
+  "paper": "YH-2026-01",
+  "receivedAt": "2026-11-04",
+  "sourceNote": "教研组题库来件，第 3 题为同号更正稿，另含第 5 题。",
+  "questions": [
+    {
+      "id": "B-3",
+      "number": "3",
+      "body": "<p><strong>更正稿</strong> 教研组提供的第 3 题材料如下。</p><ol><li>找出材料中的两处错误。</li><li>说明修改理由。</li></ol>",
+      "sourceNote": "教研组 2026 年 11 月更正来件，未注明是同一题勘误还是另一卷的题。"
+    },
+    {
+      "id": "B-5",
+      "number": "5",
+      "body": "<p>教研组补充题：<em>概括</em>下面这段话的中心意思。</p>",
+      "sourceNote": "教研组补充命题。"
+    }
+  ],
+  "handoffSlip": {
+    "slipNumber": "SLIP-YH-3-R1",
+    "questionNumber": "3",
+    "signedBy": "周排版",
+    "taskRef": "A-3"
+  }
+}

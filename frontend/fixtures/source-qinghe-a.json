@@ -1,0 +1,28 @@
+{
+  "fileId": "SRC-YUNXI-A",
+  "title": "云溪合成学校题库来件 A（教务处）",
+  "school": "云溪合成学校",
+  "paper": "YH-2026-01",
+  "receivedAt": "2026-11-02",
+  "sourceNote": "教务处题库第 3 版来件，含第 3 题现代文阅读。",
+  "questions": [
+    {
+      "id": "A-3",
+      "number": "3",
+      "body": "<p>阅读下面的材料，完成第 3 题。</p><p><strong>材料一</strong> 云溪合成学校的读书节在每年<em>十一月</em>举行。</p><ol><li>概括材料一的主要内容。</li><li>结合材料谈谈你的理解。</li></ol>",
+      "sourceNote": "教务处 2026 年读书节命题材料，选用自校刊。"
+    },
+    {
+      "id": "A-4",
+      "number": "4",
+      "body": "<p>默写《劝学》中“青，取之于蓝”一句。</p><ul><li>注意通假字</li><li>不得增删字词</li></ul>",
+      "sourceNote": "教材必修上册第二单元。"
+    }
+  ],
+  "handoffSlip": {
+    "slipNumber": "SLIP-YH-3",
+    "questionNumber": "3",
+    "signedBy": "周排版",
+    "taskRef": "A-3"
+  }
+}

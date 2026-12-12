@@ -5,6 +5,10 @@ export function printableProofs(proofs: Proof[], paper: string): Proof[] {
   return proofs.filter((proof) => proof.paper === paper && proof.audience === '考生' && proof.status === '准印')
 }
 
+/**
+ * 考生签发件：只含该卷用途为考生且已准印的题。
+ * 来源说明、内部备注、段落定位标签都不进入签发件。
+ */
 export function buildPrintDocument(proofs: Proof[], paper: string): string {
   const document = window.document.implementation.createHTMLDocument(`考生校样 ${paper}`)
   const heading = document.createElement('h1')
